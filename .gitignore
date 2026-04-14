@@ -1,0 +1,46 @@
+# Credenciais e configurações sensíveis
+*.env
+.env.*
+config/credentials.json
+secrets/
+
+# Arquivos de configuração local
+local-config.json
+my-credentials.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
+*.backup
+
+# Arquivos de teste
+test-videos/
+sample-uploads/
